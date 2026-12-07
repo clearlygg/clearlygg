@@ -1,59 +1,144 @@
+# 👋 Hey, I'm Clearly.
+
+**Developer · Creator · Designer**
+
+I build things for the web and Roblox. From interactive game systems to modern websites, I enjoy turning ideas into polished, functional experiences.
 
 
-<a href="https://clearlygg.com" title="Visit clearlygg.com">
-  <img src="./hero.svg" width="100%" alt="clearly.gg — full-stack developer and UI engineer" />
-</a>
+\
 
-<p align="center">
-  <a href="https://clearlygg.com"><img src="https://img.shields.io/badge/portfolio-clearlygg.com-5fd6b6?style=flat-square&labelColor=0d1117" alt="Portfolio" /></a>
-  <a href="https://synccn.com"><img src="https://img.shields.io/badge/building-synccn.com-00a8ff?style=flat-square&labelColor=0d1117" alt="Synccn" /></a>
-  <a href="https://discord.com/users/899624765109702737"><img src="https://img.shields.io/badge/discord-say%20hi-8a9bb0?style=flat-square&logo=discord&logoColor=white&labelColor=0d1117" alt="Discord" /></a>
-</p>
 
-## <samp>01 // selected_work</samp>
+---
 
-<p align="center">
-  <a href="https://synccn.com"><img src="./synccn.svg" width="49%" alt="synccn — React components you own. synccn.com" /></a>
-  <a href="https://clearlygg.com"><img src="./portfolio.svg" width="49%" alt="clearly.gg — a home for everything I build. clearlygg.com" /></a>
-</p>
+## 01 / About Me
 
-- **[synccn](https://synccn.com)** — React + Tailwind components you copy into your project and own outright. No black-box package, every detail is yours to change.
-- **[clearlygg](https://clearlygg.com)** — my corner of the internet: projects, experiments, and the tools I use.
+I'm a developer who enjoys working across different areas of technology.
 
-## <samp>02 // toolchain</samp>
+I spend my time building Roblox experiences, developing websites, experimenting with new technologies, and improving the little details that make a project stand out.
 
-<p align="center">
-  <sub><samp>LANGUAGES</samp></sub><br />
-  <img src="https://skillicons.dev/icons?i=ts,js,python,go,lua,html,css&theme=dark" alt="TypeScript, JavaScript, Python, Go, Lua, HTML, CSS" />
-</p>
-<p align="center">
-  <sub><samp>FRAMEWORKS</samp></sub><br />
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,discordjs&theme=dark" alt="React, Next.js, Tailwind CSS, Node.js, Discord.js" />
-</p>
-<p align="center">
-  <sub><samp>TOOLING</samp></sub><br />
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,azure,mongodb,pycharm,firebase&theme=dark" alt="Git, GitHub, VS Code, Vercel, Azure, MongoDB, PyCharm, Firebase" />
-</p>
+- 🎮 Roblox development and game systems
+- 💻 Website development and design
+- 🎨 User interfaces and user experiences
+- ⚙️ Automation, tooling, and experimentation
+- 🚀 Always learning something new
 
-## <samp>03 // config</samp>
+---
 
-```ts
-export const clearly = {
-  role: "self-taught developer",
-  focus: ["UI systems", "developer tools", "Roblox engineering"],
-  shipping: ["synccn.com", "clearlygg.com"],
-  motto: "make it fast. make it useful. make it feel right.",
-} as const;
-```
+## 02 / What I Do
 
-## <samp>04 // right_now</samp>
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-<p align="center">
-  <a href="https://discord.com/users/899624765109702737" title="Find me on Discord">
-    <img src="https://lanyard.cnrad.dev/api/899624765109702737?hideDecoration=true&bg=0d1117&borderRadius=14px" alt="Clearly's live Discord status" />
-  </a>
-</p>
+### 🎮 Roblox Development
 
-<p align="center">
-  <sub><samp>git push origin main // keep shipping</samp></sub>
-</p>
+Creating interactive experiences with an emphasis on gameplay, performance, and polished interfaces.
+
+- Luau scripting
+- Game systems and mechanics
+- UI implementation
+- Data persistence
+- Gameplay optimization
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🌐 Web Development
+
+Building modern websites with clean layouts, responsive designs, and thoughtful interactions.
+
+- React and TypeScript
+- HTML and CSS
+- Responsive interfaces
+- Framer Motion
+- Frontend architecture
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## 03 / Tech Stack
+
+**Languages**
+
+
+
+
+\
+
+
+**Frameworks & Tools**
+
+
+
+
+\
+
+
+---
+
+## 04 / Featured Projects
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🎮 Crossline
+
+A Roblox multiplayer game project focused on competitive gameplay, custom systems, and a complete interface design system.
+
+**Focus:** Game Development · UI · Luau
+
+[View Project →](YOUR_PROJECT_LINK)
+
+\</td> \<td width="50%" valign="top">
+
+### 🌐 Portfolio
+
+A personal website showcasing my development work, projects, and online presence.
+
+**Focus:** React · TypeScript · Design
+
+[View Project →](YOUR_PROJECT_LINK)
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## 05 / GitHub Statistics
+
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=1677FF&icon_color=1677FF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=1677FF\&icon_color=1677FF\&text_color=C9D1D9)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=1677FF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=1677FF\&text_color=C9D1D9)" /> \</p>
+
+\<p align="center">   \<img width="95%" src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark-blue&hide_border=true&background=0D1117](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=github-dark-blue\&hide_border=true\&background=0D1117)" /> \</p>
+
+---
+
+## 06 / Get In Touch
+
+Have a project, an idea, or just want to talk?
+
+I'm always interested in connecting with other developers and creators.
+
+\<p align="center">
+&#x20; \<a href="YOUR_DISCORD">
+&#x20;   \<img src="[https://img.shields.io/badge/Discord-Connect-1677FF?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Discord-Connect-1677FF?style=for-the-badge\&logo=discord\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:YOUR_EMAIL">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-1677FF?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-1677FF?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="YOUR_WEBSITE">
+&#x20;   \<img src="[https://img.shields.io/badge/Website-Visit-1677FF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Website-Visit-1677FF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<sub>Designed & built with curiosity.\</sub>
+&#x20; \<br />
+&#x20; \<sub>© Clearly · Thanks for stopping by!\</sub>
+\</p>
